@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "sazabi",
+  "displayName": "Sazabi",
+  "version": "1.0.0",
+  "description": "Sazabi for AI coding agents: investigate production incidents, query logs, and run the Sazabi agent through the Sazabi MCP server.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Investigate a production incident in Sazabi and find the root cause.",
+    "Search Sazabi logs for errors in the last hour."
+  ],
+  "keywords": [
+    "sazabi",
+    "observability",
+    "logs",
+    "incidents",
+    "debugging",
+    "production",
+    "monitoring",
+    "mcp"
+  ],
+  "author": {
+    "name": "Sazabi",
+    "email": "rut@sazabi.ai"
+  },
+  "homepage": "https://sazabi.ai",
+  "repository": "https://github.com/sazabi/plugin",
+  "license": "MIT"
+}

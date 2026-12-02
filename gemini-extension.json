@@ -1,7 +1,7 @@
 {
   "name": "sazabi",
   "version": "1.0.0",
-  "description": "Connect your coding agent to Sazabi, the AI observability platform where agents find and fix production issues. Query logs, investigate issues, and run the Sazabi agent from your editor or terminal.",
+  "description": "Sazabi for AI coding agents: investigate production incidents, query logs, and run the Sazabi agent through the Sazabi MCP server.",
   "mcpServers": {
     "sazabi": {
       "httpUrl": "https://mcp.sazabi.com/mcp"

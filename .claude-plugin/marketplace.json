@@ -1,15 +1,14 @@
 {
   "name": "sazabi",
-  "description": "Sazabi plugins for Claude Code",
+  "description": "The Sazabi plugin, updated in this repository.",
   "owner": {
-    "name": "Sazabi",
-    "email": "rut@sazabi.ai"
+    "name": "Sazabi"
   },
   "plugins": [
     {
       "name": "sazabi",
       "source": "./",
-      "description": "Connect your coding agent to Sazabi, the AI observability platform where agents find and fix production issues. Query logs, investigate issues, and run the Sazabi agent from your editor or terminal."
+      "description": "Sazabi for AI coding agents: investigate production incidents, query logs, and run the Sazabi agent through the Sazabi MCP server."
     }
   ]
 }

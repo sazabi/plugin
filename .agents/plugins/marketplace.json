@@ -1,5 +1,8 @@
 {
   "name": "sazabi",
+  "interface": {
+    "displayName": "Sazabi"
+  },
   "plugins": [
     {
       "name": "sazabi",
