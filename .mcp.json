@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sazabi": {
+      "type": "http",
+      "url": "https://mcp.sazabi.com/mcp"
+    }
+  }
+}

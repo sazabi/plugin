@@ -1,29 +1,45 @@
-# Sazabi for Cursor
+# Sazabi plugin
 
 [Sazabi](https://sazabi.ai) is an AI observability platform. Its agents investigate your production logs and issues, find the root cause, and help you fix problems faster.
 
-This plugin connects Cursor to the Sazabi MCP server, so you can work with your Sazabi projects without leaving the editor.
+This repo connects your coding agent to the Sazabi MCP server (`https://mcp.sazabi.com/mcp`). Sign-in uses OAuth in your browser, where you pick the organization and project the connection may access. No API key is needed.
 
-## What you get
-
-Through one remote MCP server (`sazabi`, at `https://mcp.sazabi.com/mcp`), Cursor can:
-
-- Query and search your logs
-- List, read, and manage issues
-- Start and follow Sazabi agent threads
-- Use the rest of the Sazabi API through the `search` and `execute` tools
+With it, your agent can query and search logs, list and manage issues, start and follow Sazabi agent threads, and reach the rest of the Sazabi API through the `search` and `execute` tools.
 
 ## Install
 
-1. Install the plugin from the Cursor Marketplace.
-2. Open **Cursor Settings > MCP**. The `sazabi` server will show as needing authentication.
-3. Start the sign-in from the server's entry. Your browser opens, you choose which organization and project the connection may access, and Cursor acts as you.
+### Cursor
 
-No API key is needed. From the Cursor CLI, run `cursor-agent mcp login sazabi`.
+Install **Sazabi** from the Cursor Marketplace, then start the sign-in from **Cursor Settings > MCP**. From the CLI: `cursor-agent mcp login sazabi`.
 
-### Manual setup
+### Claude Code
 
-If you prefer to configure the server yourself, add this to `~/.cursor/mcp.json` (or `.cursor/mcp.json` in a project):
+```
+/plugin marketplace add sazabi/plugin
+/plugin install sazabi@sazabi
+```
+
+Then run `/mcp` and authenticate the `sazabi` server.
+
+### Codex
+
+```
+codex plugin marketplace add sazabi/plugin
+```
+
+Then install **sazabi** from the plugin directory.
+
+### Gemini CLI
+
+```
+gemini extensions install https://github.com/sazabi/plugin
+```
+
+Then run `/mcp auth sazabi` in a session.
+
+### Any MCP client
+
+Add this to your client's `mcp.json`:
 
 ```json
 {
