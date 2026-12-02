@@ -1,0 +1,15 @@
+{
+  "name": "sazabi",
+  "description": "Sazabi plugins for Claude Code",
+  "owner": {
+    "name": "Sazabi",
+    "email": "rut@sazabi.ai"
+  },
+  "plugins": [
+    {
+      "name": "sazabi",
+      "source": "./",
+      "description": "Connect your coding agent to Sazabi, the AI observability platform where agents find and fix production issues. Query logs, investigate issues, and run the Sazabi agent from your editor or terminal."
+    }
+  ]
+}
