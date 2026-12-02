@@ -1,0 +1,24 @@
+{
+  "name": "sazabi",
+  "displayName": "Sazabi",
+  "version": "1.0.0",
+  "description": "Connect Cursor to Sazabi, the AI observability platform where agents find and fix production issues. Query logs, investigate issues, and run the Sazabi agent from your editor.",
+  "author": {
+    "name": "Sazabi",
+    "email": "rut@sazabi.ai"
+  },
+  "homepage": "https://sazabi.ai",
+  "repository": "https://github.com/sazabi/cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "sazabi",
+    "observability",
+    "logs",
+    "incidents",
+    "debugging",
+    "production",
+    "monitoring",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg"
+}
