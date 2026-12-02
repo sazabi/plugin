@@ -1,13 +1,11 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "sazabi",
   "version": "1.0.0",
-  "description": "Connect your coding agent to Sazabi, the AI observability platform where agents find and fix production issues. Query logs, investigate issues, and run the Sazabi agent from your editor or terminal.",
+  "description": "Sazabi for AI coding agents: investigate production incidents, query logs, and run the Sazabi agent through the Sazabi MCP server.",
   "author": {
     "name": "Sazabi",
     "email": "rut@sazabi.ai"
   },
-  "homepage": "https://sazabi.ai",
   "repository": "https://github.com/sazabi/plugin",
   "license": "MIT",
   "keywords": [

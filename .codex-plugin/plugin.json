@@ -1,0 +1,27 @@
+{
+  "name": "sazabi",
+  "version": "1.0.0",
+  "description": "Sazabi for AI coding agents: investigate production incidents, query logs, and run the Sazabi agent through the Sazabi MCP server.",
+  "author": {
+    "name": "Sazabi",
+    "email": "rut@sazabi.ai"
+  },
+  "homepage": "https://sazabi.ai",
+  "repository": "https://github.com/sazabi/plugin",
+  "license": "MIT",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Sazabi",
+    "shortDescription": "Investigate production incidents with Sazabi",
+    "longDescription": "Sazabi is an AI observability platform for production systems. This plugin connects your agent to the Sazabi MCP server, so it can query and search logs, investigate and manage issues, and start and follow Sazabi agent threads that find the root cause of a problem and fix it.",
+    "defaultPrompt": "Investigate a production incident in Sazabi and find the root cause.",
+    "developerName": "Sazabi",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://sazabi.ai"
+  }
+}
