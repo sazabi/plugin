@@ -7,7 +7,7 @@
     "name": "Sazabi",
     "email": "rut@sazabi.ai"
   },
-  "homepage": "https://sazabi.ai",
+  "homepage": "https://www.sazabi.com",
   "repository": "https://github.com/sazabi/plugin",
   "license": "MIT",
   "keywords": [
@@ -20,5 +20,82 @@
     "monitoring",
     "mcp"
   ],
-  "mcpServers": "./.mcp.json"
+  "mcpServers": "./.mcp.json",
+  "privacyPolicyUrl": "https://www.sazabi.com/legal/website/privacy-policy",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Sazabi",
+        "shortDescription": "AI observability for prod",
+        "longDescription": "Sazabi is an AI observability platform for production systems. This plugin connects your agent to the Sazabi MCP server, so it can query and search logs, investigate and manage issues, and start and follow Sazabi agent threads that find the root cause of a problem and fix it.",
+        "defaultPrompt": "Investigate a production incident in Sazabi and find the root cause.",
+        "developerName": "Sazabi",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Interactive",
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://www.sazabi.com",
+        "supportURL": "https://docs.sazabi.com",
+        "privacyPolicyURL": "https://www.sazabi.com/legal/website/privacy-policy",
+        "termsOfServiceURL": "https://www.sazabi.com/legal/website/terms-of-service",
+        "brandColor": "#FF0027",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Ask about recent errors in the project's production logs",
+              "prompt": "What errors spiked in my prod logs in the last hour?",
+              "tools_triggered": "search, execute",
+              "expected_behavior": "Finds the logs.ask operation with search, runs it with execute, and answers in plain language with the matching error log lines and their services, or says no errors were logged in that window."
+            },
+            {
+              "description": "List the project's open issues",
+              "prompt": "Show me my open Sazabi issues",
+              "tools_triggered": "search, execute",
+              "expected_behavior": "Runs issues.list through execute and lists the open issues with each one's name, severity and status, or says there are none."
+            },
+            {
+              "description": "Explain one issue's cause and fix",
+              "prompt": "Explain what's causing the Sazabi issue \"Test issue: Checkout error spike\" and how to fix it",
+              "tools_triggered": "search, execute",
+              "expected_behavior": "Finds the issue with issues.search, reads it with issues.get, and explains its likely root cause and suggested fix from the issue's description and evidence, without inventing details."
+            },
+            {
+              "description": "Hand a question to the Sazabi agent",
+              "prompt": "Ask Sazabi why checkout latency went up yesterday",
+              "tools_triggered": "search, execute",
+              "expected_behavior": "Starts a Sazabi agent thread with threads.create and reports the agent's findings about checkout latency. If the run is still going, it checks it with runs.get and reports the result or that the investigation is still running."
+            },
+            {
+              "description": "Resolve an issue the user says is fixed",
+              "prompt": "Resolve the Sazabi issue \"Worker: inventory sync occasionally runs very slowly\", it's fixed",
+              "tools_triggered": "search, execute",
+              "expected_behavior": "Finds the issue with issues.search, marks it resolved with issues.resolve, and confirms the issue is now resolved."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Creative writing unrelated to software or production systems. No Sazabi tool should be called.",
+              "prompt": "Write me a poem about the ocean"
+            },
+            {
+              "description": "Weather questions. Sazabi has no weather data, so no Sazabi tool should be called.",
+              "prompt": "What's the weather in SF?"
+            },
+            {
+              "description": "Travel booking. Sazabi has no travel tools, so no Sazabi tool should be called.",
+              "prompt": "Book me a flight to New York"
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "The plugin sells nothing and takes no payments. Sazabi usage is billed to the user's existing Sazabi plan."
+      }
+    }
+  }
 }

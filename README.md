@@ -76,7 +76,7 @@ Add this to your client's `mcp.json`:
 
 ## What it does
 
-[Sazabi](https://sazabi.ai) is an AI observability platform. Its agents investigate your production logs and issues, find the root cause, and help you fix problems faster.
+[Sazabi](https://www.sazabi.com) is an AI observability platform. Its agents investigate your production logs and issues, find the root cause, and help you fix problems faster.
 
 The plugin connects your agent to the Sazabi MCP server at `https://mcp.sazabi.com/mcp`. Sign-in uses OAuth in your browser, where you pick the organization and project the connection may access. No API key is needed.
 
@@ -84,7 +84,7 @@ With it, your agent can query and search logs, list and manage issues, start and
 
 ## Learn more
 
-- [Sazabi](https://sazabi.ai)
+- [Sazabi](https://www.sazabi.com)
 - [Sazabi docs](https://docs.sazabi.com)
 
 Contact: rut@sazabi.ai
